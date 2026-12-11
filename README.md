@@ -22,9 +22,27 @@ Tax answers should come from the official publication, and they should say which
 
 The notebook asks: "Who can I claim as a dependent?"
 
-Keyword search and vector search each print a top 5. Every line shows a rank, a similarity score from 0 to 1, and a citation such as `IRS Pub 501, page 12`. The last cell prints whether Publication 501 is in the vector top 5.
+Keyword search ranks pages that repeat "claim" and "dependent." Publication 501, the publication about dependents, is not in that top 5. Its best keyword rank is 9.
 
-TODO: paste the top 5 from each search after you run Section 8. Do not fill this in from memory.
+Vector search puts Publication 501 in the top 5, at ranks 3 and 4.
+
+Keyword search:
+
+- 1. IRS Pub 970, page 28 (0.395)
+- 2. IRS Pub 970, page 19 (0.366)
+- 3. IRS Pub 596, page 18 (0.347)
+- 4. IRS Pub 596, page 17 (0.334)
+- 5. IRS Pub 970, page 28 (0.329)
+
+Vector search:
+
+- 1. IRS Pub 17, page 38 (0.687)
+- 2. IRS Pub 17, page 29 (0.682)
+- 3. IRS Pub 501, page 17 (0.673)
+- 4. IRS Pub 501, page 11 (0.668)
+- 5. IRS Pub 17, page 28 (0.663)
+
+The scores are both similarities from 0 to 1, but they are not the same scale. Compare the ranks, not the numbers.
 
 ## What is not built yet (roadmap)
 
