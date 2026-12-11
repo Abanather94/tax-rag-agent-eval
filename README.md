@@ -87,14 +87,6 @@ tax-rag-agent-eval/
 
 Running the notebook creates `data/raw/` (the PDFs and `sources.csv`) and `data/processed/chunks.csv`. Those folders are not committed. `src/` and `tests/` are empty placeholders.
 
-## Data source and disclaimer
 
-The publications are public documents from irs.gov. This is a learning and portfolio project. It is not tax advice.
 
-## About
 
-[Your name] · [LinkedIn URL]
-
-I built this to practice retrieval and evaluation for AI in tax.
-
-I built this while refreshing my Python skills. I used an AI coding assistant as a tutor, and I wrote and ran each step myself so I could explain every part of it.
